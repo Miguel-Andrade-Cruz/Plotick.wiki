@@ -2,49 +2,56 @@
 from the mother class (calcular, plotar, X_inicial, X_final, and cor) isa already applied.
 
 
-#First degree
+# First degree
+
 f(x) = a * x + b
 ### **Syntax:**
 `PrimeiroGrau(ceef_A, coef_B);`
 
 
 
-#Second degree
+# Second degree
+
 f(x) = a * x**2 + b*x + c
 ### **Syntax:**
 `SegundoGrau(coef_A, coef_B, coef_B);`
 
 
 
-#Third degree
+# Third degree
+
 f(x) = a * x**3
 ### **Syntax:**
 `TerceiroGrau(coef_A);`
 
 
 
-#Sine
+# Sine
+
 f(x) = sin(x)
 ### **Syntax:**
 `Senoidal();`
 
 
 
-#Cosine
+# Cosine
+
 f(x) = cos(x)
 ### **Syntax:**
 `Cossenoidal();`
 
 
 
-#Tangential
+# Tangential
+
 f(x) = tan(x)
 ### **Syntax:**
 `Tangencial();`
 
 
 
-#Exponential
+# Exponential
+
 f(x) = a**x
 ### **Syntax:**
 `Exponencial(coef_A);`
