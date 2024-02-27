@@ -14,18 +14,13 @@ on the function draw and it will appear when you press the play button.
 
 ## Documentation structure
 Here I will split in hierarchy:
-## `Funcao`: The Abstraction
-1.  `PrimeiroGrau`
-2.  `SegundoGrau`
-3.  `TerceiroGrau`
-4.  `Senoidal`
-5.  `Cossenoidal`
-6.  `Tangencial`
-7.  `Exponencial`
 
-## Grid
+## `Funcao`: The Abstraction
+
+## `Quadriculado`
 * Size
 * Resolution
+* proportion
 
 
 
