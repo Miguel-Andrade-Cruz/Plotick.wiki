@@ -1,0 +1,1 @@
+Herdado de GraphBase, atua na plotagem do gráfico por meio de funções, passadas por meio de Equation. O método `plot()` unifca as informações das dependências e gera o gráfico no canvas ponto a ponto.
