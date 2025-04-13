@@ -1,1 +1,0 @@
-# Discord: Miguel Andrade
