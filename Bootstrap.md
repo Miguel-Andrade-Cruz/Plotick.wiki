@@ -1,0 +1,1 @@
+Inicia o programa com tudo que for necesário para gerar os demais scripts.
