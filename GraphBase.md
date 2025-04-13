@@ -1,0 +1,1 @@
+Responsável por fazer as funções principais de todo tipo de gráfico, além de intercomunicar UserInterface, params e Equation.
