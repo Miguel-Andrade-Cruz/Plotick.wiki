@@ -5,6 +5,6 @@ Controla o tamanho em pixels do canvas
 Número de quadrados de uma linha ou coluna, de uma ponta a outra do canvas.
 ## `PROPORTION`
 Proporção necessária para correção do gráfico em relação ao quadriculado.
-##`PLANE_CORRECTION`
+## `PLANE_CORRECTION`
 Corrige o sentido do eixo y dentro do canvas.
 
