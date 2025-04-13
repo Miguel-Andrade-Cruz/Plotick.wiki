@@ -1,0 +1,1 @@
+Semelhante ao Graph, gera através do método `plot()`, porém através de funções paramétricas.
