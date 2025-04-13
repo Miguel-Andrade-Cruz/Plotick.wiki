@@ -1,4 +1,4 @@
-> ## Esse arquivo contém informações cruciais para o funcionamento do plotick, então cuidado ao alterar.
+> Esse arquivo contém informações cruciais para o funcionamento do plotick, então cuidado ao alterar.
  ## `CHECKBOARD_SIZE`
 Controla o tamanho em pixels do canvas
 ## `SQUARES`
